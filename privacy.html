@@ -1,1 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datenschutzhinweise – Ausgabenmanager</title>
+  <style>
+    body{font-family:Arial,sans-serif;line-height:1.65;max-width:850px;margin:40px auto;padding:0 20px;color:#1f2937}
+    h1,h2{color:#14532d} .notice{background:#fff7ed;border-left:4px solid #f97316;padding:12px 16px}
+    footer{margin-top:40px;border-top:1px solid #ddd;padding-top:16px;color:#64748b;font-size:.9rem}
+  </style>
+</head>
+<body>
+  <h1>Datenschutzhinweise</h1>
+  <p><strong>Ausgabenmanager – private, lokale Anwendung</strong></p>
+  <p class="notice"><strong>Bitte vor Veröffentlichung vervollständigen:</strong> Ersetze die Platzhalter in diesem Dokument durch deine tatsächlichen Kontaktdaten. Veröffentliche keine Bankdaten, Zugangsdaten oder privaten Schlüssel.</p>
+
+  <h2>1. Verantwortliche Person</h2>
+  <p>Verantwortlich für diese private Anwendung und die damit verbundene Verarbeitung personenbezogener Daten ist:</p>
+  <p>
+    [Vollständiger Name]<br>
+    [Postanschrift]<br>
+    E-Mail: [Kontakt-E-Mail]
+  </p>
+
+  <h2>2. Zweck und Nutzung</h2>
+  <p>Der Ausgabenmanager ist eine lokal auf dem eigenen Computer betriebene Anwendung zur persönlichen Übersicht über Einnahmen, Ausgaben, Budgets und Kontoumsätze. Die Anwendung ist ausschließlich für die private Nutzung durch die verantwortliche Person bestimmt und wird nicht als öffentlicher Finanzdienst für andere Personen angeboten.</p>
+
+  <h2>3. Welche Daten verarbeitet werden</h2>
+  <p>Je nach verwendeter Funktion können insbesondere folgende Daten verarbeitet werden:</p>
+  <ul>
+    <li>manuell erfasste Einnahmen und Ausgaben (Betrag, Datum, Beschreibung und Kategorie);</li>
+    <li>Budgetwerte und wiederkehrende Buchungsvorlagen;</li>
+    <li>bei aktivierter Bankanbindung: Kontoinformationen und von der Bank bereitgestellte Umsatzdaten, beispielsweise Buchungsdatum, Betrag, Verwendungszweck und Transaktionskennung;</li>
+    <li>technische Verbindungsdaten, die für die Bankautorisierung und den Abruf von Umsätzen erforderlich sind.</li>
+  </ul>
+
+  <h2>4. Lokale Speicherung</h2>
+  <p>Die Finanzdaten werden grundsätzlich lokal auf dem Computer in der Datei <code>daten.json</code> gespeichert. Konfiguration und ein privater API-Schlüssel können ebenfalls lokal im Projektordner liegen. Die Sicherheit dieser Dateien hängt auch von den Einstellungen, dem Benutzerkonto und der Absicherung des Computers ab.</p>
+  <p>Die Anwendung selbst speichert keine PIN, TAN oder das Passwort des Onlinebankings. Die Anmeldung und Freigabe erfolgen im Autorisierungsablauf der Bank beziehungsweise des eingesetzten Open-Banking-Anbieters.</p>
+
+  <h2>5. Bankanbindung und Empfänger</h2>
+  <p>Wenn die optionale Bankanbindung aktiviert und ein Konto ausdrücklich freigegeben wird, kommuniziert die Anwendung über das Internet mit Enable Banking, um die autorisierten Kontoumsätze abzurufen. Dabei werden die für die Anfrage und den Kontozugriff erforderlichen Daten an Enable Banking und gegebenenfalls an die beteiligte Bank übermittelt. Es werden nur die im Freigabeablauf autorisierten Kontoinformationen abgerufen.</p>
+  <p>Für die Verarbeitung durch Enable Banking gelten zusätzlich dessen eigene Datenschutzinformationen und Bedingungen. Bitte prüfe diese vor der Kontofreigabe.</p>
+  <p>Die Anwendung ist für den Abruf von Kontoinformationen vorgesehen und löst keine Überweisungen oder Zahlungen aus.</p>
+
+  <h2>6. Synchronisierung, Import und Export</h2>
+  <p>Bei aktivierter Bankanbindung kann die Anwendung in regelmäßigen Abständen Kontoumsätze abrufen, während sie auf dem Computer läuft. CSV-Dateien können manuell importiert oder exportiert werden. Importierte Daten werden in die lokale Finanzübersicht übernommen, soweit sie nicht als bereits vorhanden erkannt werden.</p>
+
+  <h2>7. Rechtsgrundlage und Aufbewahrung</h2>
+  <p>Bei rein privater Nutzung erfolgt die Verarbeitung zur Führung der persönlichen Finanzübersicht. Die Daten bleiben gespeichert, bis sie in der lokalen Anwendung gelöscht oder die entsprechenden Dateien entfernt werden. Es besteht kein automatischer Cloud-Speicher durch die Anwendung selbst; Betriebssystem-, Backup- oder Synchronisierungsdienste des Computers können jedoch unabhängig davon Dateien synchronisieren.</p>
+
+  <h2>8. Sicherheit</h2>
+  <p>Der Computer sollte durch ein starkes Benutzerpasswort und aktuelle Sicherheitsupdates geschützt werden. Die Datei mit dem privaten API-Schlüssel und die Finanzdatei dürfen nicht in ein öffentliches Repository hochgeladen oder an Dritte weitergegeben werden. Es wird empfohlen, vertrauliche Dateien von öffentlich geteilten Projektdateien getrennt aufzubewahren und sichere Backups anzulegen.</p>
+
+  <h2>9. Rechte und Kontakt</h2>
+  <p>Bei Fragen zur Verarbeitung oder zu Datenschutzanliegen kannst du dich an die oben angegebene Kontaktadresse wenden. Soweit Datenschutzrecht anwendbar ist, bestehen die dort vorgesehenen Rechte, insbesondere auf Auskunft, Berichtigung und Löschung.</p>
+
+  <h2>10. Änderungen</h2>
+  <p>Diese Hinweise können angepasst werden, wenn sich Funktionen oder die Datenverarbeitung der Anwendung ändern.</p>
+
+  <footer>Stand: 30. November 2026 · Private Anwendung – kein öffentlicher Bankdienst.</footer>
+</body>
+</html>
 
